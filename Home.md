@@ -1,0 +1,1 @@
+Quanta is a Minecraft modpack that unites a semi-realistic tech progression with an easy to understand and play gameplay loop.
